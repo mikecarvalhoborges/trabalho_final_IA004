@@ -15,6 +15,13 @@ Analisar a ficha cadastral e estrutural de uma escola brasileira no **Censo Esco
   - **Não (`< 600` pontos — `0`):** **19.898 escolas (`85,24%`)**
   - **Sim (`>= 600` pontos — `1`):** **3.445 escolas (`14,76%`)**
 
+### Fonte e Acesso aos Dados Originais
+
+| Base | Fonte | Acesso |
+| :--- | :--- | :--- |
+| **Censo Escolar da Educação Básica 2025** (microdados, versão 2, julho de 2026) | INEP, Ministério da Educação | [gov.br/inep: microdados do Censo Escolar](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-escolar) |
+| **ENEM 2025** (microdados) | INEP, Ministério da Educação | [gov.br/inep: microdados do ENEM](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem) |
+
 ---
 
 ## 📂 2. Arquivos do Repositório
